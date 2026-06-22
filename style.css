@@ -1,0 +1,56 @@
+.head{
+    display: flex;
+    background-color: blue;
+    color: white;
+    font-family: sans-serif;
+    font-size: xx-large;
+    align-items: center;
+    justify-content: center;
+}
+
+#task{
+    width: 300px;  
+}
+
+select{
+    width:200px;
+    margin-left: 25px;
+}
+#dead{
+    margin-left: 25px;
+}
+
+button{
+    margin-left: 25px;
+    cursor: pointer;
+}
+.navbar{  
+    margin-top: 50px;
+    
+}
+.mark-done{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.task-list{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.task-row {
+    border: 1px solid black;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight:bold;
+    font-size: medium;
+    font-family: sans-serif;
+    padding: 3px;
+
+}
